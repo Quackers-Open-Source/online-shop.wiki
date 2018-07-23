@@ -14,11 +14,11 @@
 - GitHub - PR Reviews 
 
 #### Code Style 
-- Official [y] Best Practices & Recommendations  
+- Official [Hybris Coding Standards](https://wiki.hybris.com/display/hybrisALF/Coding+Standards)
 - TBD: Java, Angular
 
 #### Documentation:
-- [GitHub.com: Quackers Online Shop Wiki](http://github.com/)
+- [GitHub.com: Quackers Online Shop Wiki](https://github.com/Quackers-Open-Source/online-shop/wiki)
 
 #### IDE 
 - our recommendation is, but not limited, to use IntelliJ IDEA (+ Hybris Plugin)
@@ -27,10 +27,10 @@
 - [Git](https://git-scm.com/)
 
 #### Repository
-- [GitHub.com Quackers Online Shop](http://github.com/)
+- [GitHub.com Quackers Online Shop](https://github.com/Quackers-Open-Source/online-shop)
 
 #### Tasks & Issues Tracker:
-- Trello (Board & URL TBD)
+- [Trello Quackers Online Shop](https://trello.com/b/FEDFsjVQ/quackers-online-shop)
 
 #### Team Chat: 
 - [Quackers @ Keybase](https://keybase.io/team/quackers)
