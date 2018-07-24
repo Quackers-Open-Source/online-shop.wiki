@@ -21,13 +21,13 @@
 - [GitHub.com: Quackers Online Shop Wiki](https://github.com/Quackers-Open-Source/online-shop/wiki)
 
 #### IDE 
-- our recommendation is, but not limited, to use IntelliJ IDEA (+ Hybris Plugin)
+Our recommendation is, but not limited, to [use IntelliJ IDEA (with Hybris Integration Plugin)]( https://github.com/Quackers-Open-Source/online-shop/wiki/Project-Setup).
 
 #### Version Control System
 - [Git](https://git-scm.com/)
 
 #### Repository
-- [GitHub.com Quackers Online Shop](https://github.com/Quackers-Open-Source/online-shop)
+- [GitHub.com/Quackers Online Shop](https://github.com/Quackers-Open-Source/online-shop)
 
 #### Tasks & Issues Tracker:
 - [Trello Quackers Online Shop](https://trello.com/b/FEDFsjVQ/quackers-online-shop)
