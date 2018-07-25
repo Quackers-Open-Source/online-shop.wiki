@@ -3,5 +3,5 @@
 
 [Project Setup](https://github.com/Quackers-Open-Source/online-shop/wiki/Project-Setup)
 
-[Hybris Code Style](https://github.com/Quackers-Open-Source/online-shop/wiki/Hybris-Code-Style)
+[Code Style](https://github.com/Quackers-Open-Source/online-shop/wiki/Code-Style)
 

@@ -14,7 +14,7 @@
 - GitHub - PR Reviews 
 
 #### Code Style 
-- [Quackers Online Shop Wiki: Hybris Code Style](https://github.com/Quackers-Open-Source/online-shop/wiki/Hybris-Code-Style)
+- [Quackers Online Shop Wiki: Code Style](https://github.com/Quackers-Open-Source/online-shop/wiki/Code-Style)
 - TBD: Java, Angular
 
 #### Documentation:
