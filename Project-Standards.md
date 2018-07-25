@@ -14,7 +14,7 @@
 - GitHub - PR Reviews 
 
 #### Code Style 
-- Official [Hybris Coding Standards](https://wiki.hybris.com/display/hybrisALF/Coding+Standards)
+- [Quackers Online Shop Wiki: Hybris Code Style](https://github.com/Quackers-Open-Source/online-shop/wiki/Hybris-Code-Style)
 - TBD: Java, Angular
 
 #### Documentation:
