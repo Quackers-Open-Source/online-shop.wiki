@@ -5,3 +5,4 @@
 
 [Code Style](https://github.com/Quackers-Open-Source/online-shop/wiki/Code-Style)
 
+[Definion of Done](https://github.com/Quackers-Open-Source/online-shop/wiki/Definition-of-Done)
