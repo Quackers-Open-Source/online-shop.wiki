@@ -8,9 +8,11 @@ This page describes the coding standards and conventions which should be conside
 
 2. Java Code Style
 
-   Quackers Online Shop adopts [Google Java Style Guide](<https://google.github.io/styleguide/javaguide.html> ). 
+   Quackers Online Shop adopts [Google Java Style Guide](<https://google.github.io/styleguide/javaguide.html> ).
 
-3. Angular Code Style
+   To integrate it with your favorite IDE, follow the steps in the [Project Setup](https://github.com/Quackers-Open-Source/online-shop/wiki/Project-Setup). 
+
+3. Angular Code Style - TO DO
 
 
 
