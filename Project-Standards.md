@@ -15,7 +15,7 @@
 
 #### Code Style 
 - [Quackers Online Shop Wiki: Code Style](https://github.com/Quackers-Open-Source/online-shop/wiki/Code-Style)
-- TBD: Java, Angular
+
 
 #### Documentation:
 - [GitHub.com: Quackers Online Shop Wiki](https://github.com/Quackers-Open-Source/online-shop/wiki)
