@@ -11,7 +11,7 @@
 
 
 #### Code Review
-- GitHub - PR Reviews 
+- [Quackers Online Shop Wiki: Code Review](https://github.com/Quackers-Open-Source/online-shop/wiki/Code-Review) 
 
 #### Code Style 
 - [Quackers Online Shop Wiki: Code Style](https://github.com/Quackers-Open-Source/online-shop/wiki/Code-Style)
