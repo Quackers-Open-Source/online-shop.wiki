@@ -8,7 +8,7 @@
 
  - Git - https://git-scm.com/
 
- - Hybris 6.5+ - TODO: Add start URL 
+ - Hybris: Please download version 6.5.11 from [here](https://mega.nz/#F!4Gxz3JjL).
 
  - Your favorite IDE ([IntelliJ IDEA](https://www.jetbrains.com/idea/download/#section=mac) or [Eclipse](http://www.eclipse.org/downloads/) recommended)
 
