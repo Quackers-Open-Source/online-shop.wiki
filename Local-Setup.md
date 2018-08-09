@@ -4,11 +4,18 @@ Prerequisites:
 
 Steps:
 
-1. git clone forked repo.
-2. unzip hybris-....zip to repo clone.
-3. Symbolic link to /full/path/to/repo/configuration/local/config.
-4. ant clean all && ant initialize.
-5. ./hybrisserver.sh run.
+1. `git clone` forked repo.
+
+2. Unzip hybris archive to cloned repositoy folder.
+
+3. Create symbolic link to /full/path/to/repo/configuration/local/config in hybris/config:
+
+   `ln -s /full/path/to/repo/configuration/local/config hybris/config`
+
+4. `ant clean all` && `ant initialize`.
+
+5. `./hybrisserver.sh run`.
+
 6. If all good at step 5, import project in your chosen IDE.
 
 
