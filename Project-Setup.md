@@ -33,8 +33,38 @@
 
  #### 3. Configure your local environment: 
 
- Step 1: TODO: Add steps
- Step 2: ...
+Prerequisites:
+
+JAVA_HOME - must be set (test that echo $JAVA_HOME and java -version are one and same).
+
+Steps:
+
+git clone forked repo.
+
+Unzip hybris archive to cloned repositoy folder.
+
+Create symbolic link to /full/path/to/repo/configuration/local/config in hybris/config:
+
+ln -s /full/path/to/repo/configuration/local/config hybris/config
+
+ant clean all && ant initialize.
+
+./hybrisserver.sh run.
+
+If all good at step 5, import project in your chosen IDE.
+
+Troubleshooting:
+
+Issue: ant clean all fails with error=2, No such file or directory error related to smartedit.
+Details:
+
+After running: ant clean all at some point the following error will appear in the build output log:
+
+.../hybris/bin/ext-content/npmancillary/buildcallbacks.xml:287: Execute failed: java.io.IOException: Cannot run program ".../hybris/bin/ext-content/npmancillary/resources/npm/node_modules/.bin/grunt" (in directory ".../hybris/bin/ext-content/smartedit"): error=2, No such file or directory
+
+Fix/Workaround:
+
+Full path name to the Hybris installation must not contain any spaces. Replace any spaces with - (minus) signs.
 
 
 
