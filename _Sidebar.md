@@ -9,5 +9,4 @@
 
 [Definion of Done](https://github.com/Quackers-Open-Source/online-shop/wiki/Definition-of-Done)
 
-[Local Setup](https://github.com/Quackers-Open-Source/online-shop/wiki/Local-Setup)
 
